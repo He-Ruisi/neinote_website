@@ -958,3 +958,16 @@ dialog.nyt-dialog::backdrop {
 .nyt-carousel-btn.is-next {
   right: 10px;
 }
+
+/* ============ Beta 红色主下载按钮 ============ */
+.nyt-download-btn.is-red {
+  background: #c62828;
+  border-color: #c62828;
+  color: #fff;
+}
+
+.nyt-download-btn.is-red:hover {
+  background: #a91d1d;
+  border-color: #a91d1d;
+  color: #fff;
+}

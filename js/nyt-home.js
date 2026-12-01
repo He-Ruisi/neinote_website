@@ -35,7 +35,7 @@
       heroKicker: '本地优先 · 树状大纲 · 核心永久免费',
       heroSlogan: '让所有的细枝末节，汇聚成生活本身。',
       heroDownloadAlpha: '下载 Alpha 版',
-      heroDownloadBeta: 'Beta 版（即将上线）',
+      heroDownloadBeta: '下载 Beta 版',
       linkWhy: '为什么选择 Twiggo？',
       linkCompare: 'Alpha 与 Beta 对比',
       windowTitle: '枝络 · 实机演示',
@@ -74,7 +74,7 @@
       heroKicker: 'LOCAL-FIRST OUTLINER · CORE FREE',
       heroSlogan: 'Gathering every little detail into life itself.',
       heroDownloadAlpha: 'Download Alpha',
-      heroDownloadBeta: 'Beta (Coming Soon)',
+      heroDownloadBeta: 'Download Beta',
       linkWhy: 'Why Twiggo?',
       linkCompare: 'Alpha vs Beta',
       windowTitle: 'twiggo-display.mp4',
@@ -152,20 +152,24 @@
       },
       compare: {
         eyebrow: 'ARCHITECTURE · ALPHA VS BETA',
-        title: 'Alpha 版与 Beta 版（Go + MyGo）对比',
+        title: 'Alpha 版与 Beta 版（Go + MyGo）详细对比',
         html:
-          '<p class="nyt-dialog-lead">为了追求更极致的性能与更轻量的原生体验，Twiggo 正在从 Alpha 版的 WebView 架构迁移至 Go + MyGo 新技术栈。</p>' +
+          '<p class="nyt-dialog-lead">为了追求更极致的性能与更轻量的原生体验，Twiggo 已从 Alpha 版的 WebView 架构全面演进至 Beta 版的 Go + MyGo 原生技术栈。</p>' +
           '<table class="nyt-compare-table">' +
-          '<thead><tr><th>维度</th><th>Alpha 版（当前可下载）</th><th>Beta 版（即将上线）</th></tr></thead>' +
+          '<thead><tr><th>对比维度</th><th>Alpha 版（v2.30.2）</th><th>Beta 版（v1.1.0 · 推荐）</th></tr></thead>' +
           '<tbody>' +
-          '<tr><td><strong>底层技术栈</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong>（原生渲染）</td></tr>' +
-          '<tr><td><strong>运行依赖</strong></td><td>依赖系统 Edge WebView2</td><td>无 WebView2 依赖，更轻量</td></tr>' +
-          '<tr><td><strong>主题与打磨</strong></td><td>完整可用（含 6 套极简 + 扩展主题）</td><td>主题系统仍在打磨中</td></tr>' +
+          '<tr><td><strong>底层技术栈</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong>（纯原生自绘渲染）</td></tr>' +
+          '<tr><td><strong>运行依赖</strong></td><td>依赖系统 Edge WebView2</td><td><strong>零 WebView2 依赖</strong>，单文件直接运行</td></tr>' +
+          '<tr><td><strong>安装包体积</strong></td><td>约 28 MB</td><td><strong>约 24 MB</strong>（更小巧）</td></tr>' +
+          '<tr><td><strong>启动与内存</strong></td><td>需拉起 WebView 进程，内存较高</td><td><strong>毫秒级冷启动</strong>，常驻内存大幅降低</td></tr>' +
+          '<tr><td><strong>贴边唤醒与流畅度</strong></td><td>受限于 WebView 合成帧率</td><td><strong>原生 60fps+ 动画</strong>，三模式切换更跟手</td></tr>' +
+          '<tr><td><strong>主题与外观</strong></td><td>完整可用（6 套极简 + 扩展主题）</td><td>全新原生主题系统（持续打磨丰富中）</td></tr>' +
+          '<tr><td><strong>数据与升级</strong></td><td>本地 JSON/SQLite 存储</td><td>本地优先，完全兼容平滑迁移</td></tr>' +
           '<tr><td><strong>核心授权</strong></td><td>核心功能永久免费</td><td>核心功能同样永久免费</td></tr>' +
           '</tbody>' +
           '</table>' +
           '<ul class="nyt-dialog-links">' +
-          '<li><button type="button" data-panel="runtime">查看 Alpha 版运行说明 →</button></li>' +
+          '<li><button type="button" data-panel="runtime">查看运行与升级说明 →</button></li>' +
           '</ul>'
       },
       pricing: {
@@ -293,20 +297,24 @@
       },
       compare: {
         eyebrow: 'ARCHITECTURE · ALPHA VS BETA',
-        title: 'Alpha vs Beta (Go + MyGo) Comparison',
+        title: 'Alpha vs Beta (Go + MyGo) Detailed Comparison',
         html:
-          '<p class="nyt-dialog-lead">To achieve native speed and a smaller footprint, Twiggo is migrating from the Alpha WebView architecture to a new Go + MyGo stack.</p>' +
+          '<p class="nyt-dialog-lead">To achieve native speed and a smaller footprint, Twiggo has evolved from the Alpha WebView architecture to the Beta Go + MyGo native stack.</p>' +
           '<table class="nyt-compare-table">' +
-          '<thead><tr><th>Dimension</th><th>Alpha (Available Now)</th><th>Beta (Coming Soon)</th></tr></thead>' +
+          '<thead><tr><th>Dimension</th><th>Alpha (v2.30.2)</th><th>Beta (v1.1.0 · Recommended)</th></tr></thead>' +
           '<tbody>' +
-          '<tr><td><strong>Tech Stack</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong> (Native)</td></tr>' +
-          '<tr><td><strong>Runtime</strong></td><td>Requires Microsoft Edge WebView2</td><td>No WebView2 dependency, lighter footprint</td></tr>' +
-          '<tr><td><strong>Theming</strong></td><td>Complete (6 minimal + expansion themes)</td><td>Theme system currently in progress</td></tr>' +
+          '<tr><td><strong>Tech Stack</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong> (Native rendering)</td></tr>' +
+          '<tr><td><strong>Runtime</strong></td><td>Requires Microsoft Edge WebView2</td><td><strong>Zero WebView2 dependency</strong>, standalone EXE</td></tr>' +
+          '<tr><td><strong>Installer Size</strong></td><td>~28 MB</td><td><strong>~24 MB</strong> (Lighter)</td></tr>' +
+          '<tr><td><strong>Startup &amp; Memory</strong></td><td>Spawns WebView process, higher RAM</td><td><strong>Instant cold start</strong>, much lower memory</td></tr>' +
+          '<tr><td><strong>Edge-Snap &amp; Motion</strong></td><td>Limited by WebView compositing</td><td><strong>Native 60fps+</strong>, smoother 3-mode switching</td></tr>' +
+          '<tr><td><strong>Theming</strong></td><td>Complete (6 minimal + expansion themes)</td><td>New native theme system (actively refining)</td></tr>' +
+          '<tr><td><strong>Data &amp; Upgrade</strong></td><td>Local-first storage</td><td>Local-first, seamless migration</td></tr>' +
           '<tr><td><strong>Pricing</strong></td><td>Core features free forever</td><td>Core features equally free forever</td></tr>' +
           '</tbody>' +
           '</table>' +
           '<ul class="nyt-dialog-links">' +
-          '<li><button type="button" data-panel="runtime">View Alpha Setup Guide →</button></li>' +
+          '<li><button type="button" data-panel="runtime">View Setup &amp; Upgrade Guide →</button></li>' +
           '</ul>'
       },
       pricing: {
