@@ -1,14 +1,14 @@
 {
-  "version": "2.30.2",
-  "releaseDate": "2026-11-23",
-  "downloadUrl": "https://download.tcommon.top/twiggo-v2.30.2.exe",
+  "version": "beta-1.1.0",
+  "releaseDate": "2026-12-01",
+  "downloadUrl": "https://download.tcommon.top/twiggo-beta-1.1.0.exe",
   "changelog": [
-    "枝络 (Twiggo) v2.30.2 正式发布",
+    "枝络 (Twiggo) Beta 1.1.0 正式发布",
     "新增更新检查与版本日志弹窗",
     "优化伴生悬浮抽屉弹出与贴边吸附性能",
     "提升本地数据存储安全性与数据完整性保障"
   ],
-  "size": 29114880,
-  "sha256": "58998d2b229a95d9940812cd56c93db8f9b3ce773ce20538ec8eb34d2f38f24c",
-  "tag": "v2.30.2"
+  "size": 25439232,
+  "sha256": "b5c4d92ffacbe05af7dc36a57ee48cb0eedc374e96be17ad3cb90c1c70439876",
+  "tag": "v1.1.0-beta"
 }

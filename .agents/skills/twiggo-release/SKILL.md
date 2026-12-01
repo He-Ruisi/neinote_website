@@ -1,11 +1,14 @@
 ---
 name: twiggo-release
-description: 查看并发布 Neinote_ReX 构建目录下的最新 Twiggo 版本，自动同步上传至 Cloudflare R2、创建 GitHub Release，并同步更新官网所有版本号、体积与下载链接。
+description: 【Alpha 通道】查看并发布 Neinote_ReX 构建目录下的最新 Twiggo Alpha 版本，自动同步上传至 Cloudflare R2、创建 GitHub Release，并同步更新官网所有版本号、体积与下载链接。
 ---
 
-# Twiggo 全自动化发布技能 (Twiggo Release Skill)
+# Twiggo Alpha 全自动化发布技能 (Twiggo Alpha Release Skill)
 
-本技能为 **枝络 (Twiggo)** 提供端到端（End-to-End）的客户端自动化发布管线，打通「本地构建产物 -> 双源云端分发 -> 官网门面更新 -> 客户端更新契约」的完整交付闭环。
+> [!NOTE]
+> 当前处于 Alpha 向 Beta 过渡阶段：本技能（`/twiggo-release`）专门用于 **Alpha 版本**发布，保留所有原有 Alpha 版本逻辑与归档。如需发布 **Beta 版本**安装包，请使用 `/twiggo-beta-release`。
+
+本技能为 **枝络 (Twiggo) Alpha 通道**提供端到端（End-to-End）的客户端自动化发布管线，打通「本地构建产物 -> 双源云端分发 -> 官网门面更新 -> 客户端更新契约」的完整交付闭环。
 
 ---
 

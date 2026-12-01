@@ -157,16 +157,17 @@ function detectRelease() {
     detectedVer = '0.1.0';
   }
 
-  // 统一版本格式处理
-  const isAlpha = /alpha/i.test(detectedVer);
+  // 统一版本格式处理（Alpha 通道：若未显式指定 beta，则默认按 alpha 处理）
   const isBeta = /beta/i.test(detectedVer);
+  const isAlpha = /alpha/i.test(detectedVer) || !isBeta;
   const cleanVer = detectedVer.replace(/^v[-_]?/i, '');
   const coreVer = cleanVer.replace(/^(alpha|beta)[-_]?/i, '');
+  const normalizedVer = isAlpha ? `alpha-${coreVer}` : `beta-${coreVer}`;
 
-  const tagVer = isAlpha ? `v${coreVer}-alpha` : (isBeta ? `v${coreVer}-beta` : `v${coreVer}`);
-  const displayVer = isAlpha ? `Alpha ${coreVer}` : (isBeta ? `Beta ${coreVer}` : `v${coreVer}`);
+  const tagVer = isAlpha ? `v${coreVer}-alpha` : `v${coreVer}-beta`;
+  const displayVer = isAlpha ? `Alpha ${coreVer}` : `Beta ${coreVer}`;
 
-  const targetPrefix = isAlpha ? 'alpha-' : (isBeta ? 'beta-' : 'v');
+  const targetPrefix = isAlpha ? 'alpha-' : 'beta-';
   const targetFileName = `twiggo-${targetPrefix}${coreVer}.exe`;
   const targetFilePath = path.join(RELEASE_DIR, targetFileName);
 
