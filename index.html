@@ -110,10 +110,16 @@
             <span class="nyt-window-dot is-red"></span>
             <span class="nyt-window-dot"></span>
             <span class="nyt-window-dot"></span>
-            <span class="nyt-window-title" data-i18n="windowTitle">枝络 · 实机演示</span>
+            <span class="nyt-window-title" id="demo-window-title" data-i18n="windowTitle">枝络 · 三模式演示</span>
           </div>
-          <video class="nyt-video" src="asset/twiggo-display.mp4" controls autoplay muted loop playsinline
-            preload="metadata"></video>
+          <div class="nyt-video-carousel" id="demo-carousel">
+            <video class="nyt-video is-active" data-demo-title="枝络 · 三模式演示" src="asset/Twiggo_3modes.mp4" controls autoplay muted loop playsinline
+              preload="metadata"></video>
+            <video class="nyt-video" data-demo-title="枝络 · 实机演示" src="asset/twiggo-display.mp4" controls muted loop playsinline
+              preload="metadata"></video>
+            <button type="button" class="nyt-carousel-btn is-prev" id="demo-prev-btn" aria-label="上一个演示">&#8249;</button>
+            <button type="button" class="nyt-carousel-btn is-next" id="demo-next-btn" aria-label="下一个演示">&#8250;</button>
+          </div>
         </div>
       </div>
     </section>

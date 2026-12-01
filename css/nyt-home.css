@@ -906,3 +906,55 @@ dialog.nyt-dialog::backdrop {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ============ Demo 视频轮播与左右切换按钮 ============ */
+.nyt-video-carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.nyt-video-carousel .nyt-video {
+  display: none;
+  width: 100%;
+}
+
+.nyt-video-carousel .nyt-video.is-active {
+  display: block;
+}
+
+.nyt-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(18, 18, 18, 0.55);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.78;
+}
+
+.nyt-carousel-btn:hover {
+  background: rgba(18, 18, 18, 0.85);
+  opacity: 1;
+}
+
+.nyt-carousel-btn.is-prev {
+  left: 10px;
+}
+
+.nyt-carousel-btn.is-next {
+  right: 10px;
+}

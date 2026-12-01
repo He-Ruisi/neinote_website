@@ -664,3 +664,37 @@
     }
   });
 })();
+
+// ============ Demo 视频轮播左右切换 ============
+(function initDemoCarousel() {
+  const carousel = document.getElementById('demo-carousel');
+  if (!carousel) return;
+
+  const videos = Array.from(carousel.querySelectorAll('.nyt-video'));
+  const prevBtn = document.getElementById('demo-prev-btn');
+  const nextBtn = document.getElementById('demo-next-btn');
+  const titleEl = document.getElementById('demo-window-title');
+  if (videos.length < 2 || !prevBtn || !nextBtn) return;
+
+  let currentIndex = 0;
+
+  function showSlide(index) {
+    const nextIndex = (index + videos.length) % videos.length;
+    videos.forEach((video, i) => {
+      if (i === nextIndex) {
+        video.classList.add('is-active');
+        video.play().catch(() => {});
+        if (titleEl && video.dataset.demoTitle) {
+          titleEl.textContent = video.dataset.demoTitle;
+        }
+      } else {
+        video.classList.remove('is-active');
+        video.pause();
+      }
+    });
+    currentIndex = nextIndex;
+  }
+
+  prevBtn.addEventListener('click', () => showSlide(currentIndex - 1));
+  nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+})();
