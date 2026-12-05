@@ -156,11 +156,11 @@
         html:
           '<p class="nyt-dialog-lead">为了追求更极致的性能与更轻量的原生体验，Twiggo 已从 Alpha 版的 WebView 架构全面演进至 Beta 版的 Go + MyGo 原生技术栈。</p>' +
           '<table class="nyt-compare-table">' +
-          '<thead><tr><th>对比维度</th><th>Alpha 版（v2.30.2）</th><th>Beta 版（v1.1.0 · 推荐）</th></tr></thead>' +
+          '<thead><tr><th>对比维度</th><th>Alpha 版（v2.30.2）</th><th>Beta 版（v1.1.3 · 推荐）</th></tr></thead>' +
           '<tbody>' +
           '<tr><td><strong>底层技术栈</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong>（纯原生自绘渲染）</td></tr>' +
           '<tr><td><strong>运行依赖</strong></td><td>依赖系统 Edge WebView2</td><td><strong>零 WebView2 依赖</strong>，单文件直接运行</td></tr>' +
-          '<tr><td><strong>安装包体积</strong></td><td>约 28 MB</td><td><strong>约 24 MB</strong>（更小巧）</td></tr>' +
+          '<tr><td><strong>安装包体积</strong></td><td>约 28 MB</td><td><strong>约 26 MB</strong>（更小巧）</td></tr>' +
           '<tr><td><strong>启动与内存</strong></td><td>需拉起 WebView 进程，内存较高</td><td><strong>毫秒级冷启动</strong>，常驻内存大幅降低</td></tr>' +
           '<tr><td><strong>贴边唤醒与流畅度</strong></td><td>受限于 WebView 合成帧率</td><td><strong>原生 60fps+ 动画</strong>，三模式切换更跟手</td></tr>' +
           '<tr><td><strong>主题与外观</strong></td><td>完整可用（6 套极简 + 扩展主题）</td><td>全新原生主题系统（持续打磨丰富中）</td></tr>' +
@@ -301,11 +301,11 @@
         html:
           '<p class="nyt-dialog-lead">To achieve native speed and a smaller footprint, Twiggo has evolved from the Alpha WebView architecture to the Beta Go + MyGo native stack.</p>' +
           '<table class="nyt-compare-table">' +
-          '<thead><tr><th>Dimension</th><th>Alpha (v2.30.2)</th><th>Beta (v1.1.0 · Recommended)</th></tr></thead>' +
+          '<thead><tr><th>Dimension</th><th>Alpha (v2.30.2)</th><th>Beta (v1.1.3 · Recommended)</th></tr></thead>' +
           '<tbody>' +
           '<tr><td><strong>Tech Stack</strong></td><td>React + Go + Wails v3</td><td><strong>Go + MyGo</strong> (Native rendering)</td></tr>' +
           '<tr><td><strong>Runtime</strong></td><td>Requires Microsoft Edge WebView2</td><td><strong>Zero WebView2 dependency</strong>, standalone EXE</td></tr>' +
-          '<tr><td><strong>Installer Size</strong></td><td>~28 MB</td><td><strong>~24 MB</strong> (Lighter)</td></tr>' +
+          '<tr><td><strong>Installer Size</strong></td><td>~28 MB</td><td><strong>~26 MB</strong> (Lighter)</td></tr>' +
           '<tr><td><strong>Startup &amp; Memory</strong></td><td>Spawns WebView process, higher RAM</td><td><strong>Instant cold start</strong>, much lower memory</td></tr>' +
           '<tr><td><strong>Edge-Snap &amp; Motion</strong></td><td>Limited by WebView compositing</td><td><strong>Native 60fps+</strong>, smoother 3-mode switching</td></tr>' +
           '<tr><td><strong>Theming</strong></td><td>Complete (6 minimal + expansion themes)</td><td>New native theme system (actively refining)</td></tr>' +
